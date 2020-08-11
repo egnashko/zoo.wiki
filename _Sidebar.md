@@ -2,4 +2,4 @@
 
 ** Some component name **
 
-* [Some link](https://google.com)
+* [Some link](https://github.com/egnashko/zoo/wiki/home)

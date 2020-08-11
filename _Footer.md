@@ -1,0 +1,1 @@
+This custom footer will be available on all blocks
